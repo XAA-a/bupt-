@@ -1,39 +1,39 @@
-# Geometry and Reward Ambiguity in DPO
+# DPO 中的参数几何与奖励歧义
 
-A controlled, six-action study of direct preference optimization (DPO), developed as an AI graduate-course research project by Sisi Xia.
+本项目是一项人工智能研究生课程研究，通过六个离散动作组成的可控环境，分析直接偏好优化（Direct Preference Optimization，DPO）的优化机制。
 
-The project asks when a decline in the preferred action's probability signals a decline in expected reward. It studies parameter geometry, restricted model capacity, comparison coverage, and uncertainty about rewards of unobserved actions. All experiments use local CPU computation with NumPy float64. No language model download or GPU is required.
+研究的核心问题是，偏好动作的概率下降在什么情况下会伴随期望奖励下降。实验考察参数几何、模型表达能力、偏好比较的覆盖范围，以及未观测动作的奖励信息对这一判断的影响。核心计算使用本地 CPU 和 NumPy float64，无需下载语言模型或使用 GPU。
 
-## What the code does
+## 主要功能
 
-- Implements standard DPO, DPO with chosen negative-log-likelihood anchoring, and fixed-coefficient DPO-Shift.
-- Compares independent full-rank, coupled full-rank, and two-parameter feature matrices. The restricted condition changes both geometry and capacity.
-- Samples frozen Bradley–Terry preferences under three reward vectors, three comparison graphs, and additional label flips.
-- Evaluates identical deterministic policy trajectories under different rewards for unobserved actions.
-- Computes exact expected reward, per-action probabilities, good-action mass, KL divergence, entropy, preference cross-entropy, and a KL-regularized reward objective.
-- Produces paired bootstrap confidence intervals, sensitivity analyses, and matched-KL comparisons with explicit unreached and overshoot statuses.
+- 实现标准 DPO、加入偏好动作负对数似然（NLL）锚定项的 DPO，以及固定系数的 DPO-Shift。
+- 比较独立满秩、耦合满秩和双参数三类特征矩阵。双参数条件同时改变几何结构和表达能力。
+- 在三种奖励向量、三种比较覆盖范围及不同额外标签翻转率下，生成固定的 Bradley–Terry 偏好数据。
+- 保持训练策略轨迹完全相同，仅改变未观测动作的奖励，进行反事实评估。
+- 精确计算期望奖励、各动作概率、优质动作集合的概率质量、KL 散度、熵、偏好交叉熵和 KL 正则化奖励目标。
+- 生成配对 Bootstrap 置信区间、敏感性分析，以及标明未达到和越过目标情况的匹配 KL 比较。
 
-The objectives and likelihood-displacement phenomenon come from existing research. This project provides a controlled implementation and mechanism analysis. Its synthetic results do not establish language-model performance gains.
+所使用的优化目标和似然位移现象均已有相关研究。本项目提供可控实现和机制分析，合成环境中的结果不构成语言模型性能提升的证据。
 
-## Repository contents
+## 仓库结构
 
 ```text
-configs/suite.json       Frozen experiment configurations
-src/core.py             Policies, objectives, analytic gradients, and metrics
-src/run_suite.py        CPU experiment runner and validated resume
-src/analyze.py          Scalar results, paired statistics, and diagnostics
-src/check_artifacts.py  Independent checks of regenerated raw/scalar outputs
-src/figures.py          Diagnostic plots and a primary summary CSV
-src/control_report.py   Tables for all control settings
-tests/test_core.py      Autograd, finite-difference, and identity checks
-requirements.txt        Pinned Python dependencies
+configs/suite.json       已冻结的实验配置
+src/core.py             策略、损失函数、解析梯度与评估指标
+src/run_suite.py        CPU 实验运行与续跑校验
+src/analyze.py          标量结果、配对统计与诊断分析
+src/check_artifacts.py  对重新生成的原始数据及标量结果进行独立校验
+src/figures.py          诊断图与主实验汇总 CSV
+src/control_report.py   各项对照实验的结果表
+tests/test_core.py      自动微分、有限差分与恒等式检查
+requirements.txt        固定版本的 Python 依赖
 ```
 
-This repository contains the experiment code and configuration. Raw experiment results, generated figures, manuscript files, and research-workflow tools are excluded. Running the commands below creates local `results/` and `figures/` directories, which Git ignores.
+仓库包含实验代码和配置。原始实验结果、生成的图表、论文文件及研究工作流工具未上传。运行以下命令后，会在本地生成 `results/` 和 `figures/` 目录，这两个目录已加入 Git 忽略规则。
 
-## Installation
+## 环境安装
 
-Use Python 3.11. Run commands from the repository root.
+建议使用 Python 3.11，所有命令均在仓库根目录执行。
 
 ```bash
 git clone https://github.com/XAA-a/bupt-.git
@@ -41,20 +41,20 @@ cd bupt-
 python -m venv .venv
 ```
 
-Activate the environment in PowerShell with `.venv\Scripts\Activate.ps1`, or on Linux/macOS with `source .venv/bin/activate`.
+在 PowerShell 中执行 `.venv\Scripts\Activate.ps1` 激活环境，在 Linux 或 macOS 中执行 `source .venv/bin/activate`。
 
 ```bash
 python -m pip install -r requirements.txt
 ```
 
-PyTorch is used only for independent correctness tests, which explicitly use CPU float64. To use the CPU-only PyTorch distribution, install it before the other requirements.
+PyTorch 仅用于独立的正确性测试，测试明确使用 CPU float64。如需安装 CPU 专用版本，可先执行以下命令，再安装其余依赖。
 
 ```bash
 python -m pip install torch==2.2.0 --index-url https://download.pytorch.org/whl/cpu
 python -m pip install -r requirements.txt
 ```
 
-## Quick correctness and sanity checks
+## 正确性测试与小规模检查
 
 ```bash
 python -m unittest discover -s tests -v
@@ -62,9 +62,9 @@ python -m src.run_suite --sanity
 python -m src.analyze --sanity
 ```
 
-The tests compare analytic gradients against PyTorch autograd and finite differences, verify exact count aggregation against sample-level losses, check reductions to standard DPO, and test local gradient predictions. Sanity execution uses two seeds in one primary scenario and writes separate sanity outputs.
+测试通过 PyTorch 自动微分和有限差分核对解析梯度，验证计数聚合与逐样本损失的等价性、相关目标退化为标准 DPO 时的一致性，以及局部梯度预测。小规模检查在一个主实验场景中使用两个随机种子，结果写入独立的检查目录。
 
-## Run the full study
+## 运行完整实验
 
 ```bash
 python -m src.run_suite
@@ -74,23 +74,23 @@ python -m src.figures
 python -m src.control_report
 ```
 
-The frozen suite contains 4,860 primary runs, 6,360 control runs, and six deterministic training trajectories, stored in 567 method-batch NPZ files. Stochastic settings use twenty paired datasets. Primary runs use 512 comparisons, 2,000 full-batch updates, learning rate 0.01, and logging every twenty updates. The final iterate is used for primary comparisons. Repeated comparisons are aggregated by integer counts without changing the full-batch objective.
+冻结配置共包含 4,860 次主实验、6,360 次对照实验和 6 条确定性训练轨迹，训练记录按方法和配置批次保存为 567 个 NPZ 文件。随机实验设置使用 20 组配对数据集。主实验采用 512 条比较、2,000 次全批量梯度更新和 0.01 的学习率，每 20 次更新记录一次状态，以最后一次迭代作为主要比较结果。重复比较通过整数计数进行精确聚合，保持全批量优化目标不变。
 
-Existing completed batches are reused after configuration, data, feature, reference, seed, and trajectory checks. For an independent rerun, use a fresh clone or preserve and relocate existing generated outputs first. Do not use `--freeze` with the supplied manifest. It is intended only for creating a manifest when one does not already exist.
+续跑时，程序会核对配置、数据、特征、参考策略、随机种子和轨迹信息，再复用已完成的批次。如需独立重跑，可重新克隆仓库，或先保留并移走已有的生成结果。随仓库提供的配置已经冻结，无需执行 `--freeze`，该选项仅用于配置文件尚不存在时生成新配置。
 
-Analysis includes all recorded control settings. It uses paired bootstrap confidence intervals with 10,000 resamples and fixed bootstrap seed 20261215. A matched-KL comparison uses the first logged crossing and reports missing or overshot targets. Matched-KL comparisons can have incomplete paired coverage and unequal update counts.
+分析覆盖所有已记录的对照设置。配对 Bootstrap 置信区间使用 10,000 次重采样，固定随机种子为 20261215。匹配 KL 比较使用首次越过目标值的已记录检查点，并报告未达到目标或越过容差范围的情况。这类比较可能存在配对覆盖不完整、更新次数不一致的问题。
 
-Important generated outputs include `results/runs.csv`, `summary.csv`, `paired_effects.csv`, `matched_kl.csv`, `matched_kl_pairs.csv`, `counterfactual.csv`, `geometry.csv`, `completeness.json`, and `artifact_checks.json`. Plots are written as PDF and PNG files under `figures/`.
+主要生成结果均位于 `results/` 目录，包括 `runs.csv`、`summary.csv`、`paired_effects.csv`、`matched_kl.csv`、`matched_kl_pairs.csv`、`counterfactual.csv`、`geometry.csv`、`completeness.json` 和 `artifact_checks.json`。图表以 PDF 和 PNG 格式保存到 `figures/` 目录。
 
-## Interpretation and limits
+## 结果解读与研究局限
 
-Preferred-action probability alone cannot determine reward consequences when comparisons leave other rewards unobserved. Identical policies can increase or decrease expected reward across reward worlds that agree on every observed comparison. Anchoring and shifting have setting-dependent trade-offs.
+当偏好比较未覆盖其他动作的奖励信息时，仅凭偏好动作的概率变化无法判断奖励后果。在所有已观测比较上保持一致的不同奖励环境中，同一策略轨迹可能带来期望奖励上升，也可能带来下降。锚定项和偏移项的收益与代价依赖具体实验设置。
 
-The gradient sign calculation and anchoring threshold are local diagnostics. They do not guarantee behavior across a full training trajectory. Full-rank feature matrices are scale matched, but their geometry can still change finite-step optimization. The low-capacity condition changes geometry as well as capacity. Numerical constrained-objective references are best-found solutions without global-optimality certification. This project does not propose a new algorithm or evaluate natural-language correctness.
+梯度符号分析和锚定阈值属于局部诊断，无法保证整个训练过程的行为。满秩特征矩阵进行了尺度匹配，但几何结构仍会影响有限步优化。低容量条件同时改变几何与表达能力，无法单独归因。受限目标的数值参考值是多次搜索找到的最好结果，未经全局最优性认证。本项目未提出新算法，也未评估自然语言回答的正确性。
 
-## Background
+## 相关研究
 
-- [Direct Preference Optimization](https://arxiv.org/abs/2305.18290)
-- [DPO-Positive and preferred-response likelihood decline](https://arxiv.org/abs/2402.13228)
-- [Likelihood displacement in preference optimization](https://arxiv.org/abs/2410.08847)
+- [直接偏好优化 DPO](https://arxiv.org/abs/2305.18290)
+- [DPO-Positive 与偏好回答似然下降](https://arxiv.org/abs/2402.13228)
+- [偏好优化中的似然位移](https://arxiv.org/abs/2410.08847)
 - [DPO-Shift](https://arxiv.org/abs/2502.07599)
