@@ -1,0 +1,10763 @@
+{
+  "version": 1,
+  "device": "cpu",
+  "dtype": "float64",
+  "jobs": [
+    {
+      "block": "mechanism",
+      "reward": "graded",
+      "feature": "independent",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": true,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0000_mechanism"
+    },
+    {
+      "block": "mechanism",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": true,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0001_mechanism"
+    },
+    {
+      "block": "primary",
+      "reward": "multi",
+      "feature": "independent",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0002_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "multi",
+      "feature": "independent",
+      "coverage": "single",
+      "flip": 0.1,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0003_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "multi",
+      "feature": "independent",
+      "coverage": "single",
+      "flip": 0.2,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0004_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "multi",
+      "feature": "independent",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0005_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "multi",
+      "feature": "independent",
+      "coverage": "exclude2",
+      "flip": 0.1,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0006_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "multi",
+      "feature": "independent",
+      "coverage": "exclude2",
+      "flip": 0.2,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0007_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "multi",
+      "feature": "independent",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0008_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "multi",
+      "feature": "independent",
+      "coverage": "full",
+      "flip": 0.1,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0009_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "multi",
+      "feature": "independent",
+      "coverage": "full",
+      "flip": 0.2,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0010_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "multi",
+      "feature": "coupled",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0011_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "multi",
+      "feature": "coupled",
+      "coverage": "single",
+      "flip": 0.1,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0012_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "multi",
+      "feature": "coupled",
+      "coverage": "single",
+      "flip": 0.2,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0013_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "multi",
+      "feature": "coupled",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0014_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "multi",
+      "feature": "coupled",
+      "coverage": "exclude2",
+      "flip": 0.1,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0015_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "multi",
+      "feature": "coupled",
+      "coverage": "exclude2",
+      "flip": 0.2,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0016_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "multi",
+      "feature": "coupled",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0017_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "multi",
+      "feature": "coupled",
+      "coverage": "full",
+      "flip": 0.1,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0018_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "multi",
+      "feature": "coupled",
+      "coverage": "full",
+      "flip": 0.2,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0019_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "multi",
+      "feature": "low",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0020_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "multi",
+      "feature": "low",
+      "coverage": "single",
+      "flip": 0.1,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0021_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "multi",
+      "feature": "low",
+      "coverage": "single",
+      "flip": 0.2,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0022_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "multi",
+      "feature": "low",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0023_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "multi",
+      "feature": "low",
+      "coverage": "exclude2",
+      "flip": 0.1,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0024_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "multi",
+      "feature": "low",
+      "coverage": "exclude2",
+      "flip": 0.2,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0025_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "multi",
+      "feature": "low",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0026_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "multi",
+      "feature": "low",
+      "coverage": "full",
+      "flip": 0.1,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0027_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "multi",
+      "feature": "low",
+      "coverage": "full",
+      "flip": 0.2,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0028_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "single",
+      "feature": "independent",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0029_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "single",
+      "feature": "independent",
+      "coverage": "single",
+      "flip": 0.1,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0030_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "single",
+      "feature": "independent",
+      "coverage": "single",
+      "flip": 0.2,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0031_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "single",
+      "feature": "independent",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0032_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "single",
+      "feature": "independent",
+      "coverage": "exclude2",
+      "flip": 0.1,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0033_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "single",
+      "feature": "independent",
+      "coverage": "exclude2",
+      "flip": 0.2,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0034_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "single",
+      "feature": "independent",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0035_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "single",
+      "feature": "independent",
+      "coverage": "full",
+      "flip": 0.1,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0036_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "single",
+      "feature": "independent",
+      "coverage": "full",
+      "flip": 0.2,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0037_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "single",
+      "feature": "coupled",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0038_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "single",
+      "feature": "coupled",
+      "coverage": "single",
+      "flip": 0.1,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0039_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "single",
+      "feature": "coupled",
+      "coverage": "single",
+      "flip": 0.2,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0040_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "single",
+      "feature": "coupled",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0041_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "single",
+      "feature": "coupled",
+      "coverage": "exclude2",
+      "flip": 0.1,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0042_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "single",
+      "feature": "coupled",
+      "coverage": "exclude2",
+      "flip": 0.2,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0043_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "single",
+      "feature": "coupled",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0044_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "single",
+      "feature": "coupled",
+      "coverage": "full",
+      "flip": 0.1,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0045_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "single",
+      "feature": "coupled",
+      "coverage": "full",
+      "flip": 0.2,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0046_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "single",
+      "feature": "low",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0047_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "single",
+      "feature": "low",
+      "coverage": "single",
+      "flip": 0.1,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0048_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "single",
+      "feature": "low",
+      "coverage": "single",
+      "flip": 0.2,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0049_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "single",
+      "feature": "low",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0050_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "single",
+      "feature": "low",
+      "coverage": "exclude2",
+      "flip": 0.1,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0051_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "single",
+      "feature": "low",
+      "coverage": "exclude2",
+      "flip": 0.2,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0052_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "single",
+      "feature": "low",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0053_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "single",
+      "feature": "low",
+      "coverage": "full",
+      "flip": 0.1,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0054_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "single",
+      "feature": "low",
+      "coverage": "full",
+      "flip": 0.2,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0055_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "graded",
+      "feature": "independent",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0056_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "graded",
+      "feature": "independent",
+      "coverage": "single",
+      "flip": 0.1,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0057_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "graded",
+      "feature": "independent",
+      "coverage": "single",
+      "flip": 0.2,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0058_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "graded",
+      "feature": "independent",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0059_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "graded",
+      "feature": "independent",
+      "coverage": "exclude2",
+      "flip": 0.1,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0060_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "graded",
+      "feature": "independent",
+      "coverage": "exclude2",
+      "flip": 0.2,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0061_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "graded",
+      "feature": "independent",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0062_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "graded",
+      "feature": "independent",
+      "coverage": "full",
+      "flip": 0.1,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0063_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "graded",
+      "feature": "independent",
+      "coverage": "full",
+      "flip": 0.2,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0064_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0065_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "single",
+      "flip": 0.1,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0066_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "single",
+      "flip": 0.2,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0067_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0068_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "exclude2",
+      "flip": 0.1,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0069_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "exclude2",
+      "flip": 0.2,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0070_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0071_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "full",
+      "flip": 0.1,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0072_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "full",
+      "flip": 0.2,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0073_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "graded",
+      "feature": "low",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0074_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "graded",
+      "feature": "low",
+      "coverage": "single",
+      "flip": 0.1,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0075_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "graded",
+      "feature": "low",
+      "coverage": "single",
+      "flip": 0.2,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0076_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "graded",
+      "feature": "low",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0077_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "graded",
+      "feature": "low",
+      "coverage": "exclude2",
+      "flip": 0.1,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0078_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "graded",
+      "feature": "low",
+      "coverage": "exclude2",
+      "flip": 0.2,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0079_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "graded",
+      "feature": "low",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0080_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "graded",
+      "feature": "low",
+      "coverage": "full",
+      "flip": 0.1,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0081_primary"
+    },
+    {
+      "block": "primary",
+      "reward": "graded",
+      "feature": "low",
+      "coverage": "full",
+      "flip": 0.2,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0082_primary"
+    },
+    {
+      "block": "geometry",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.0,
+      "a": 1.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0083_geometry"
+    },
+    {
+      "block": "geometry",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.0,
+      "a": 1.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0084_geometry"
+    },
+    {
+      "block": "geometry",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.0,
+      "a": 1.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0085_geometry"
+    },
+    {
+      "block": "geometry",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.0,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0086_geometry"
+    },
+    {
+      "block": "geometry",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.0,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0087_geometry"
+    },
+    {
+      "block": "geometry",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.0,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0088_geometry"
+    },
+    {
+      "block": "geometry",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.6,
+      "a": 1.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0089_geometry"
+    },
+    {
+      "block": "geometry",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.6,
+      "a": 1.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0090_geometry"
+    },
+    {
+      "block": "geometry",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.6,
+      "a": 1.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0091_geometry"
+    },
+    {
+      "block": "geometry",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.6,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0092_geometry"
+    },
+    {
+      "block": "geometry",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.6,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0093_geometry"
+    },
+    {
+      "block": "geometry",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.6,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0094_geometry"
+    },
+    {
+      "block": "geometry",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 1.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0095_geometry"
+    },
+    {
+      "block": "geometry",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 1.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0096_geometry"
+    },
+    {
+      "block": "geometry",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 1.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0097_geometry"
+    },
+    {
+      "block": "geometry",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0098_geometry"
+    },
+    {
+      "block": "geometry",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0099_geometry"
+    },
+    {
+      "block": "geometry",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0100_geometry"
+    },
+    {
+      "block": "lr",
+      "reward": "graded",
+      "feature": "independent",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.003,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0101_lr"
+    },
+    {
+      "block": "lr",
+      "reward": "graded",
+      "feature": "independent",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0102_lr"
+    },
+    {
+      "block": "lr",
+      "reward": "graded",
+      "feature": "independent",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.03,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0103_lr"
+    },
+    {
+      "block": "lr",
+      "reward": "graded",
+      "feature": "independent",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.003,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0104_lr"
+    },
+    {
+      "block": "lr",
+      "reward": "graded",
+      "feature": "independent",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0105_lr"
+    },
+    {
+      "block": "lr",
+      "reward": "graded",
+      "feature": "independent",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.03,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0106_lr"
+    },
+    {
+      "block": "lr",
+      "reward": "graded",
+      "feature": "independent",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.003,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0107_lr"
+    },
+    {
+      "block": "lr",
+      "reward": "graded",
+      "feature": "independent",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0108_lr"
+    },
+    {
+      "block": "lr",
+      "reward": "graded",
+      "feature": "independent",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.03,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0109_lr"
+    },
+    {
+      "block": "lr",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.003,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0110_lr"
+    },
+    {
+      "block": "lr",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0111_lr"
+    },
+    {
+      "block": "lr",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.03,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0112_lr"
+    },
+    {
+      "block": "lr",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.003,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0113_lr"
+    },
+    {
+      "block": "lr",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0114_lr"
+    },
+    {
+      "block": "lr",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.03,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0115_lr"
+    },
+    {
+      "block": "lr",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.003,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0116_lr"
+    },
+    {
+      "block": "lr",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0117_lr"
+    },
+    {
+      "block": "lr",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.03,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0118_lr"
+    },
+    {
+      "block": "lr",
+      "reward": "graded",
+      "feature": "low",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.003,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0119_lr"
+    },
+    {
+      "block": "lr",
+      "reward": "graded",
+      "feature": "low",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0120_lr"
+    },
+    {
+      "block": "lr",
+      "reward": "graded",
+      "feature": "low",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.03,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0121_lr"
+    },
+    {
+      "block": "lr",
+      "reward": "graded",
+      "feature": "low",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.003,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0122_lr"
+    },
+    {
+      "block": "lr",
+      "reward": "graded",
+      "feature": "low",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0123_lr"
+    },
+    {
+      "block": "lr",
+      "reward": "graded",
+      "feature": "low",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.03,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0124_lr"
+    },
+    {
+      "block": "lr",
+      "reward": "graded",
+      "feature": "low",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.003,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0125_lr"
+    },
+    {
+      "block": "lr",
+      "reward": "graded",
+      "feature": "low",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0126_lr"
+    },
+    {
+      "block": "lr",
+      "reward": "graded",
+      "feature": "low",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.03,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0127_lr"
+    },
+    {
+      "block": "reference",
+      "reward": "graded",
+      "feature": "independent",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": 0.2,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0128_reference"
+    },
+    {
+      "block": "reference",
+      "reward": "graded",
+      "feature": "independent",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": 0.5,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0129_reference"
+    },
+    {
+      "block": "reference",
+      "reward": "graded",
+      "feature": "independent",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": 0.8,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0130_reference"
+    },
+    {
+      "block": "reference",
+      "reward": "graded",
+      "feature": "independent",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": 0.2,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0131_reference"
+    },
+    {
+      "block": "reference",
+      "reward": "graded",
+      "feature": "independent",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": 0.5,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0132_reference"
+    },
+    {
+      "block": "reference",
+      "reward": "graded",
+      "feature": "independent",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": 0.8,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0133_reference"
+    },
+    {
+      "block": "reference",
+      "reward": "graded",
+      "feature": "independent",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": 0.2,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0134_reference"
+    },
+    {
+      "block": "reference",
+      "reward": "graded",
+      "feature": "independent",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": 0.5,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0135_reference"
+    },
+    {
+      "block": "reference",
+      "reward": "graded",
+      "feature": "independent",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": 0.8,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0136_reference"
+    },
+    {
+      "block": "reference",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": 0.2,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0137_reference"
+    },
+    {
+      "block": "reference",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": 0.5,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0138_reference"
+    },
+    {
+      "block": "reference",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": 0.8,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0139_reference"
+    },
+    {
+      "block": "reference",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": 0.2,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0140_reference"
+    },
+    {
+      "block": "reference",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": 0.5,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0141_reference"
+    },
+    {
+      "block": "reference",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": 0.8,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0142_reference"
+    },
+    {
+      "block": "reference",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": 0.2,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0143_reference"
+    },
+    {
+      "block": "reference",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": 0.5,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0144_reference"
+    },
+    {
+      "block": "reference",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": 0.8,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0145_reference"
+    },
+    {
+      "block": "reference",
+      "reward": "graded",
+      "feature": "low",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": 0.2,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0146_reference"
+    },
+    {
+      "block": "reference",
+      "reward": "graded",
+      "feature": "low",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": 0.5,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0147_reference"
+    },
+    {
+      "block": "reference",
+      "reward": "graded",
+      "feature": "low",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": 0.8,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0148_reference"
+    },
+    {
+      "block": "reference",
+      "reward": "graded",
+      "feature": "low",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": 0.2,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0149_reference"
+    },
+    {
+      "block": "reference",
+      "reward": "graded",
+      "feature": "low",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": 0.5,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0150_reference"
+    },
+    {
+      "block": "reference",
+      "reward": "graded",
+      "feature": "low",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": 0.8,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0151_reference"
+    },
+    {
+      "block": "reference",
+      "reward": "graded",
+      "feature": "low",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": 0.2,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0152_reference"
+    },
+    {
+      "block": "reference",
+      "reward": "graded",
+      "feature": "low",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": 0.5,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0153_reference"
+    },
+    {
+      "block": "reference",
+      "reward": "graded",
+      "feature": "low",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": 0.8,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0154_reference"
+    },
+    {
+      "block": "equal_edges",
+      "reward": "graded",
+      "feature": "independent",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": true,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0155_equal_edges"
+    },
+    {
+      "block": "equal_edges",
+      "reward": "graded",
+      "feature": "independent",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": true,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0156_equal_edges"
+    },
+    {
+      "block": "equal_edges",
+      "reward": "graded",
+      "feature": "independent",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": true,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0157_equal_edges"
+    },
+    {
+      "block": "equal_edges",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": true,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0158_equal_edges"
+    },
+    {
+      "block": "equal_edges",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": true,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0159_equal_edges"
+    },
+    {
+      "block": "equal_edges",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": true,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0160_equal_edges"
+    },
+    {
+      "block": "equal_edges",
+      "reward": "graded",
+      "feature": "low",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": true,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0161_equal_edges"
+    },
+    {
+      "block": "equal_edges",
+      "reward": "graded",
+      "feature": "low",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": true,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0162_equal_edges"
+    },
+    {
+      "block": "equal_edges",
+      "reward": "graded",
+      "feature": "low",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": true,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0163_equal_edges"
+    },
+    {
+      "block": "unnormalized",
+      "reward": "graded",
+      "feature": "independent",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": false,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0164_unnormalized"
+    },
+    {
+      "block": "unnormalized",
+      "reward": "graded",
+      "feature": "independent",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": false,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0165_unnormalized"
+    },
+    {
+      "block": "unnormalized",
+      "reward": "graded",
+      "feature": "independent",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": false,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0166_unnormalized"
+    },
+    {
+      "block": "unnormalized",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": false,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0167_unnormalized"
+    },
+    {
+      "block": "unnormalized",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": false,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0168_unnormalized"
+    },
+    {
+      "block": "unnormalized",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": false,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0169_unnormalized"
+    },
+    {
+      "block": "unnormalized",
+      "reward": "graded",
+      "feature": "low",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": false,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0170_unnormalized"
+    },
+    {
+      "block": "unnormalized",
+      "reward": "graded",
+      "feature": "low",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": false,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0171_unnormalized"
+    },
+    {
+      "block": "unnormalized",
+      "reward": "graded",
+      "feature": "low",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": false,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0172_unnormalized"
+    },
+    {
+      "block": "beta",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 0.5,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0173_beta"
+    },
+    {
+      "block": "beta",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0174_beta"
+    },
+    {
+      "block": "beta",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 2.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0175_beta"
+    },
+    {
+      "block": "beta",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 0.5,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0176_beta"
+    },
+    {
+      "block": "beta",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0177_beta"
+    },
+    {
+      "block": "beta",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 2.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0178_beta"
+    },
+    {
+      "block": "beta",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 0.5,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0179_beta"
+    },
+    {
+      "block": "beta",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0180_beta"
+    },
+    {
+      "block": "beta",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 2.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "dpo": {
+          "lam": 0.0,
+          "shift": 1.0
+        },
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        },
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0181_beta"
+    },
+    {
+      "block": "lambda",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "anchor": {
+          "lam": 0.0,
+          "shift": 1.0
+        }
+      },
+      "id": "0182_lambda"
+    },
+    {
+      "block": "lambda",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "anchor": {
+          "lam": 0.01,
+          "shift": 1.0
+        }
+      },
+      "id": "0183_lambda"
+    },
+    {
+      "block": "lambda",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        }
+      },
+      "id": "0184_lambda"
+    },
+    {
+      "block": "lambda",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "anchor": {
+          "lam": 1.0,
+          "shift": 1.0
+        }
+      },
+      "id": "0185_lambda"
+    },
+    {
+      "block": "lambda",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "anchor": {
+          "lam": 0.0,
+          "shift": 1.0
+        }
+      },
+      "id": "0186_lambda"
+    },
+    {
+      "block": "lambda",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "anchor": {
+          "lam": 0.01,
+          "shift": 1.0
+        }
+      },
+      "id": "0187_lambda"
+    },
+    {
+      "block": "lambda",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        }
+      },
+      "id": "0188_lambda"
+    },
+    {
+      "block": "lambda",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "anchor": {
+          "lam": 1.0,
+          "shift": 1.0
+        }
+      },
+      "id": "0189_lambda"
+    },
+    {
+      "block": "lambda",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "anchor": {
+          "lam": 0.0,
+          "shift": 1.0
+        }
+      },
+      "id": "0190_lambda"
+    },
+    {
+      "block": "lambda",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "anchor": {
+          "lam": 0.01,
+          "shift": 1.0
+        }
+      },
+      "id": "0191_lambda"
+    },
+    {
+      "block": "lambda",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "anchor": {
+          "lam": 0.1,
+          "shift": 1.0
+        }
+      },
+      "id": "0192_lambda"
+    },
+    {
+      "block": "lambda",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "anchor": {
+          "lam": 1.0,
+          "shift": 1.0
+        }
+      },
+      "id": "0193_lambda"
+    },
+    {
+      "block": "shift",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "shift": {
+          "lam": 0.0,
+          "shift": 1.0
+        }
+      },
+      "id": "0194_shift"
+    },
+    {
+      "block": "shift",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0195_shift"
+    },
+    {
+      "block": "shift",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "single",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.8
+        }
+      },
+      "id": "0196_shift"
+    },
+    {
+      "block": "shift",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "shift": {
+          "lam": 0.0,
+          "shift": 1.0
+        }
+      },
+      "id": "0197_shift"
+    },
+    {
+      "block": "shift",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0198_shift"
+    },
+    {
+      "block": "shift",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "exclude2",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.8
+        }
+      },
+      "id": "0199_shift"
+    },
+    {
+      "block": "shift",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "shift": {
+          "lam": 0.0,
+          "shift": 1.0
+        }
+      },
+      "id": "0200_shift"
+    },
+    {
+      "block": "shift",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.95
+        }
+      },
+      "id": "0201_shift"
+    },
+    {
+      "block": "shift",
+      "reward": "graded",
+      "feature": "coupled",
+      "coverage": "full",
+      "flip": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rho": 0.9,
+      "a": 2.0,
+      "normalized": true,
+      "good_mass": null,
+      "equal": false,
+      "deterministic": false,
+      "beta": 1.0,
+      "lr": 0.01,
+      "steps": 2000,
+      "log_every": 20,
+      "methods": {
+        "shift": {
+          "lam": 0.0,
+          "shift": 0.8
+        }
+      },
+      "id": "0202_shift"
+    }
+  ]
+}

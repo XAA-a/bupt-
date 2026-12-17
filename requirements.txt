@@ -1,0 +1,6 @@
+numpy==1.26.4
+scipy==1.11.4
+pandas==2.1.4
+matplotlib==3.8.0
+# PyTorch is needed only for independent correctness tests; CPU is sufficient.
+torch==2.2.0
