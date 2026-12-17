@@ -28,3 +28,11 @@ figures/*
 .pytest_cache/
 .env
 .env.*
+!results/graph/
+results/graph/*
+!results/graph/*.npz
+!results/graph/runs.csv
+!results/graph/summary.csv
+!results/graph/table.csv
+!results/graph/primary_pair_check.csv
+!results/graph/checks.json

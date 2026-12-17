@@ -16,12 +16,12 @@ plt.rcParams.update({'font.family':'serif','font.size':9,'axes.titlesize':10,'ax
                      'mathtext.fontset':'stix','pdf.fonttype':42})
 
 def save(fig,name):
+    (ROOT/"figures").mkdir(parents=True, exist_ok=True)
     fig.savefig(ROOT/f'figures/{name}.pdf')
     fig.savefig(ROOT/f'figures/{name}.png',dpi=180)
     plt.close(fig)
 
 def main():
-    (ROOT/'figures').mkdir(parents=True,exist_ok=True)
     runs=pd.read_csv(ROOT/'results/runs.csv')
     primary=runs[runs.block=='primary']
     counter=pd.read_csv(ROOT/'results/counterfactual.csv')
@@ -36,7 +36,7 @@ def main():
     for world,label,color in [('single','Single good','#D55E00'),('multi','Multiple good','#0072B2'),('graded','Graded','#009E73')]:
         d=g[g.counterfactual_world==world]
         axes[1].plot(d.step,d.reward-d.reward.iloc[0],label=label,color=color)
-    axes[1].axhline(0,color='.6',lw=.6); axes[1].set(title='Reward consequences',xlabel='Update',ylabel='Expected reward change');axes[1].legend(frameon=False,fontsize=7)
+    axes[1].axhline(0,color='.6',lw=.6); axes[1].set(title='Reward consequences',xlabel='Update',ylabel='Expected reward change');axes[1].legend(frameon=False,fontsize=6.6,loc='center left',bbox_to_anchor=(.363,.397),handlelength=1.2)
     for method in COLORS:
         d=counter[(counter.feature=='coupled')&(counter.method==method)&(counter.counterfactual_world=='graded')]
         axes[2].plot(d.step,d.p0,color=COLORS[method],label=NAMES[method])
@@ -71,15 +71,20 @@ def main():
         for method in COLORS:
             d=primary[(primary.reward_world=='graded')&(primary.feature==feature)&(primary.coverage=='full')]
             agg=d.groupby('flip').reward.agg(['mean','std'])
-            axes[1].plot(agg.index,agg['mean'],color=COLORS[method],marker=marker,ms=3,label=f'{feature}: {NAMES[method]}')
-    axes[1].set(xlabel='Extra label-flip probability',ylabel='Expected reward',title='Full comparison graph')
+            axes[1].plot(agg.index+(list(COLORS).index(method)-1)*.003,agg['mean'],color=COLORS[method],marker=marker,ms=3,label=f'{feature}: {NAMES[method]}')
+    axes[1].set_xticks([0,.1,.2]);axes[1].set(xlabel='Extra label-flip probability',ylabel='Expected reward',title='Full comparison graph')
     for method in COLORS:
         d=runs[(runs.block=='reference')&(runs.feature=='coupled')&(runs.coverage=='single')&(runs.method==method)]
         agg=d.groupby('good_mass_ref').reward.agg(['mean','std'])
         axes[2].errorbar(agg.index,agg['mean'],yerr=agg['std'],color=COLORS[method],marker='o',ms=3,capsize=2,label=NAMES[method])
     axes[2].set(xlabel='Reference good-set mass',ylabel='Expected reward',title='Reference sensitivity')
-    axes[0].legend(frameon=False,fontsize=6); axes[1].legend(frameon=False,fontsize=5.4,ncol=1);axes[2].legend(frameon=False)
-    fig.tight_layout();save(fig,'controls')
+    from matplotlib.lines import Line2D
+    fig.tight_layout()
+    handles = [Line2D([],[],color=COLORS[m],label=NAMES[m]) for m in COLORS]
+    handles += [Line2D([],[],color='.25',ls=style,label=f'a = {a}') for a,style in [(1,'--'),(2,'-')]]
+    fig.legend(handles=handles, ncol=5, loc='upper center', bbox_to_anchor=(.5,.02),
+               fontsize=8, frameon=False, columnspacing=1.6)
+    save(fig,'controls')
     # Principal readable table: graded reward, zero flips; one row per feature/coverage.
     table=[]
     for feature in ['independent','coupled','low']:

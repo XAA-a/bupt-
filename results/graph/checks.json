@@ -1,0 +1,147 @@
+{
+  "scope": "Graph table and selected numerical statements, deterministic checks",
+  "table_rows": 6,
+  "max_lp_discrepancy": 6.314393452555578e-16,
+  "checks": [
+    {
+      "label": "cases",
+      "raw": 600.0,
+      "display": "600"
+    },
+    {
+      "label": "losses",
+      "raw": 55.0,
+      "display": "55"
+    },
+    {
+      "label": "resolved",
+      "raw": 487.0,
+      "display": "487"
+    },
+    {
+      "label": "connected decisions",
+      "raw": 360.0,
+      "display": "360"
+    },
+    {
+      "label": "disconnected gains",
+      "raw": 127.0,
+      "display": "127"
+    },
+    {
+      "label": "undecided losses",
+      "raw": 54.0,
+      "display": "54"
+    },
+    {
+      "label": "undecided gains",
+      "raw": 59.0,
+      "display": "59"
+    },
+    {
+      "label": "gains",
+      "raw": 486.0,
+      "display": "486"
+    },
+    {
+      "label": "wide calls",
+      "raw": 459.0,
+      "display": "459"
+    },
+    {
+      "label": "probe false alarms",
+      "raw": 106.0,
+      "display": "106"
+    },
+    {
+      "label": "bridge decisions added",
+      "raw": 19.0,
+      "display": "19"
+    },
+    {
+      "label": "seed 18 lower",
+      "raw": -0.1202003740426153,
+      "display": "-0.12020"
+    },
+    {
+      "label": "seed 18 upper",
+      "raw": 0.2131288630231481,
+      "display": "0.21313"
+    },
+    {
+      "label": "seed 18 point",
+      "raw": 0.0400873172775865,
+      "display": "0.04009"
+    },
+    {
+      "label": "seed 18 delta_p0",
+      "raw": 0.0104378135899471,
+      "display": "0.01044"
+    },
+    {
+      "label": "seed 18 reward_change",
+      "raw": 0.0032786522618434,
+      "display": "0.00328"
+    },
+    {
+      "label": "independent width mean",
+      "raw": 0.07804081930366746,
+      "display": "0.0780"
+    },
+    {
+      "label": "independent width lower",
+      "raw": 0.05276090509455837,
+      "display": "0.0528"
+    },
+    {
+      "label": "independent width upper",
+      "raw": 0.1060731096936052,
+      "display": "0.1061"
+    },
+    {
+      "label": "coupled width mean",
+      "raw": 0.2862726912147163,
+      "display": "0.2863"
+    },
+    {
+      "label": "coupled width lower",
+      "raw": 0.22834493603153808,
+      "display": "0.2283"
+    },
+    {
+      "label": "coupled width upper",
+      "raw": 0.34308067873592696,
+      "display": "0.3431"
+    },
+    {
+      "label": "n50 coupled",
+      "raw": 0.006653948526254834,
+      "display": "0.00665"
+    },
+    {
+      "label": "graded change",
+      "raw": -0.01752251258787141,
+      "display": "-0.017523"
+    },
+    {
+      "label": "multi change",
+      "raw": 0.06676951417203122,
+      "display": "0.066770"
+    },
+    {
+      "label": "single change",
+      "raw": -0.1740648479991193,
+      "display": "-0.174065"
+    },
+    {
+      "label": "mean lower",
+      "raw": -0.41489921017027004,
+      "display": "-0.414899"
+    },
+    {
+      "label": "mean upper",
+      "raw": 0.5484382385143326,
+      "display": "0.548438"
+    }
+  ]
+}

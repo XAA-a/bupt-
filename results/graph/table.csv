@@ -1,0 +1,7 @@
+graph,runs,losses,probe_errors,probe_calls,centered_errors,centered_calls,oracle_errors,oracle_calls,wide_errors,wide_calls
+pair,120,53,7,120,53,120,0,26,0,8
+path,120,1,49,120,0,120,0,120,0,120
+star,120,0,0,120,0,120,0,120,0,120
+cycle,120,0,27,120,0,120,0,120,0,120
+split,120,1,24,120,1,120,0,101,0,91
+all,600,55,107,600,54,600,0,487,0,459
