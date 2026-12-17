@@ -1,0 +1,12 @@
+{
+  "verdict": "PASS",
+  "checked_runs": 11226,
+  "paired_method_dataset_checks": 7204,
+  "max_probability_sum_error": 6.661338147750939e-16,
+  "max_saved_parameter_probability_error": 0.0,
+  "max_csv_expected_reward_error": 6.661338147750939e-16,
+  "counterfactual_probabilities_identical": true,
+  "dtype": "float64",
+  "device": "cpu",
+  "scope": "deterministic artifact checks; not semantic acceptance"
+}

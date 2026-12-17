@@ -1,0 +1,566 @@
+{
+  "completeness": {
+    "total_runs": 11226,
+    "primary_runs": 4860,
+    "control_runs": 6360,
+    "deterministic_runs": 6,
+    "raw_batches": 567,
+    "all_finite": true,
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 20261215,
+    "seed_unit": true,
+    "block_counts": {
+      "primary": 4860,
+      "lr": 1620,
+      "reference": 1620,
+      "geometry": 1080,
+      "equal_edges": 540,
+      "unnormalized": 540,
+      "beta": 540,
+      "lambda": 240,
+      "shift": 180,
+      "mechanism": 6
+    }
+  },
+  "representative_paired_effects": [
+    {
+      "feature": "independent",
+      "coverage": "single",
+      "batch_id": "0056_primary",
+      "baseline": "dpo",
+      "method": "anchor",
+      "metric": "reward",
+      "n": 20,
+      "mean_difference": 0.2295937134481384,
+      "std_difference": 0.0048117333320367,
+      "ci_low": 0.2274028545774452,
+      "ci_high": 0.2314648817141243
+    },
+    {
+      "feature": "independent",
+      "coverage": "single",
+      "batch_id": "0056_primary",
+      "baseline": "dpo",
+      "method": "shift",
+      "metric": "reward",
+      "n": 20,
+      "mean_difference": 0.0367533912530445,
+      "std_difference": 0.0010516771752893,
+      "ci_low": 0.0363148592682082,
+      "ci_high": 0.0372124202003558
+    },
+    {
+      "feature": "independent",
+      "coverage": "exclude2",
+      "batch_id": "0059_primary",
+      "baseline": "dpo",
+      "method": "anchor",
+      "metric": "reward",
+      "n": 20,
+      "mean_difference": -0.0234495180740465,
+      "std_difference": 0.005803422052373,
+      "ci_low": -0.0258783622760251,
+      "ci_high": -0.0210097571421384
+    },
+    {
+      "feature": "independent",
+      "coverage": "exclude2",
+      "batch_id": "0059_primary",
+      "baseline": "dpo",
+      "method": "shift",
+      "metric": "reward",
+      "n": 20,
+      "mean_difference": -0.0133807860547866,
+      "std_difference": 0.0023851405378748,
+      "ci_low": -0.0143526586513747,
+      "ci_high": -0.0123175185968049
+    },
+    {
+      "feature": "coupled",
+      "coverage": "single",
+      "batch_id": "0065_primary",
+      "baseline": "dpo",
+      "method": "anchor",
+      "metric": "reward",
+      "n": 20,
+      "mean_difference": 0.1273320270863839,
+      "std_difference": 0.0004967502561643,
+      "ci_low": 0.1270902415030255,
+      "ci_high": 0.1274986209886167
+    },
+    {
+      "feature": "coupled",
+      "coverage": "single",
+      "batch_id": "0065_primary",
+      "baseline": "dpo",
+      "method": "shift",
+      "metric": "reward",
+      "n": 20,
+      "mean_difference": 0.0132975299432318,
+      "std_difference": 0.0014292630114901,
+      "ci_low": 0.0127243781031399,
+      "ci_high": 0.013937300206108
+    },
+    {
+      "feature": "coupled",
+      "coverage": "full",
+      "batch_id": "0071_primary",
+      "baseline": "dpo",
+      "method": "anchor",
+      "metric": "reward",
+      "n": 20,
+      "mean_difference": 0.0062583251099291,
+      "std_difference": 0.0021646506834238,
+      "ci_low": 0.0053001319989215,
+      "ci_high": 0.0071511469864312
+    },
+    {
+      "feature": "coupled",
+      "coverage": "full",
+      "batch_id": "0071_primary",
+      "baseline": "dpo",
+      "method": "shift",
+      "metric": "reward",
+      "n": 20,
+      "mean_difference": -0.0055487538545752,
+      "std_difference": 0.0007839890913575,
+      "ci_low": -0.0058875499536573,
+      "ci_high": -0.0052245228980742
+    },
+    {
+      "feature": "low",
+      "coverage": "single",
+      "batch_id": "0074_primary",
+      "baseline": "dpo",
+      "method": "anchor",
+      "metric": "reward",
+      "n": 20,
+      "mean_difference": 0.463064239433432,
+      "std_difference": 0.0049117366432252,
+      "ci_low": 0.4607085342490787,
+      "ci_high": 0.4647662241373583
+    },
+    {
+      "feature": "low",
+      "coverage": "single",
+      "batch_id": "0074_primary",
+      "baseline": "dpo",
+      "method": "shift",
+      "metric": "reward",
+      "n": 20,
+      "mean_difference": 0.0465647144825398,
+      "std_difference": 0.0073376962734938,
+      "ci_low": 0.0436814470040409,
+      "ci_high": 0.0498469169510582
+    },
+    {
+      "feature": "low",
+      "coverage": "full",
+      "batch_id": "0080_primary",
+      "baseline": "dpo",
+      "method": "anchor",
+      "metric": "reward",
+      "n": 20,
+      "mean_difference": -0.0047301077547902,
+      "std_difference": 0.0011846275122218,
+      "ci_low": -0.0052274942625667,
+      "ci_high": -0.0042313757890318
+    },
+    {
+      "feature": "low",
+      "coverage": "full",
+      "batch_id": "0080_primary",
+      "baseline": "dpo",
+      "method": "shift",
+      "metric": "reward",
+      "n": 20,
+      "mean_difference": -0.0006979174476258,
+      "std_difference": 0.0002446973554833,
+      "ci_low": -0.0008014951016354,
+      "ci_high": -0.0005966873907568
+    }
+  ],
+  "max_autograd_error": 1.5265566588595902e-16,
+  "max_finite_difference_error": 1.3304421106474784e-10,
+  "matched_primary_status_counts": [
+    {
+      "method": "anchor",
+      "target": 0.01,
+      "status": "matched",
+      "n": 1317
+    },
+    {
+      "method": "anchor",
+      "target": 0.01,
+      "status": "overshoot",
+      "n": 173
+    },
+    {
+      "method": "anchor",
+      "target": 0.01,
+      "status": "unreached",
+      "n": 130
+    },
+    {
+      "method": "anchor",
+      "target": 0.05,
+      "status": "matched",
+      "n": 914
+    },
+    {
+      "method": "anchor",
+      "target": 0.05,
+      "status": "overshoot",
+      "n": 165
+    },
+    {
+      "method": "anchor",
+      "target": 0.05,
+      "status": "unreached",
+      "n": 541
+    },
+    {
+      "method": "anchor",
+      "target": 0.1,
+      "status": "matched",
+      "n": 661
+    },
+    {
+      "method": "anchor",
+      "target": 0.1,
+      "status": "overshoot",
+      "n": 36
+    },
+    {
+      "method": "anchor",
+      "target": 0.1,
+      "status": "unreached",
+      "n": 923
+    },
+    {
+      "method": "dpo",
+      "target": 0.01,
+      "status": "matched",
+      "n": 1299
+    },
+    {
+      "method": "dpo",
+      "target": 0.01,
+      "status": "overshoot",
+      "n": 195
+    },
+    {
+      "method": "dpo",
+      "target": 0.01,
+      "status": "unreached",
+      "n": 126
+    },
+    {
+      "method": "dpo",
+      "target": 0.05,
+      "status": "matched",
+      "n": 934
+    },
+    {
+      "method": "dpo",
+      "target": 0.05,
+      "status": "overshoot",
+      "n": 211
+    },
+    {
+      "method": "dpo",
+      "target": 0.05,
+      "status": "unreached",
+      "n": 475
+    },
+    {
+      "method": "dpo",
+      "target": 0.1,
+      "status": "matched",
+      "n": 655
+    },
+    {
+      "method": "dpo",
+      "target": 0.1,
+      "status": "overshoot",
+      "n": 69
+    },
+    {
+      "method": "dpo",
+      "target": 0.1,
+      "status": "unreached",
+      "n": 896
+    },
+    {
+      "method": "shift",
+      "target": 0.01,
+      "status": "matched",
+      "n": 1308
+    },
+    {
+      "method": "shift",
+      "target": 0.01,
+      "status": "overshoot",
+      "n": 182
+    },
+    {
+      "method": "shift",
+      "target": 0.01,
+      "status": "unreached",
+      "n": 130
+    },
+    {
+      "method": "shift",
+      "target": 0.05,
+      "status": "matched",
+      "n": 984
+    },
+    {
+      "method": "shift",
+      "target": 0.05,
+      "status": "overshoot",
+      "n": 177
+    },
+    {
+      "method": "shift",
+      "target": 0.05,
+      "status": "unreached",
+      "n": 459
+    },
+    {
+      "method": "shift",
+      "target": 0.1,
+      "status": "matched",
+      "n": 657
+    },
+    {
+      "method": "shift",
+      "target": 0.1,
+      "status": "overshoot",
+      "n": 60
+    },
+    {
+      "method": "shift",
+      "target": 0.1,
+      "status": "unreached",
+      "n": 903
+    }
+  ],
+  "matched_graded_coupled_single": [
+    {
+      "batch_id": "0065_primary",
+      "target": 0.01,
+      "baseline": "dpo",
+      "method": "anchor",
+      "n_available": 20,
+      "n_paired": 9,
+      "mean_reward_difference": 0.0049104646767098,
+      "mean_step_difference": 22.22222222222222,
+      "mean_absolute_step_difference": 22.22222222222222
+    },
+    {
+      "batch_id": "0065_primary",
+      "target": 0.01,
+      "baseline": "dpo",
+      "method": "shift",
+      "n_available": 20,
+      "n_paired": 0,
+      "mean_reward_difference": null,
+      "mean_step_difference": null,
+      "mean_absolute_step_difference": null
+    },
+    {
+      "batch_id": "0065_primary",
+      "target": 0.01,
+      "baseline": "anchor",
+      "method": "shift",
+      "n_available": 20,
+      "n_paired": 2,
+      "mean_reward_difference": -0.0046742616884907,
+      "mean_step_difference": -20.0,
+      "mean_absolute_step_difference": 20.0
+    },
+    {
+      "batch_id": "0065_primary",
+      "target": 0.05,
+      "baseline": "dpo",
+      "method": "anchor",
+      "n_available": 20,
+      "n_paired": 8,
+      "mean_reward_difference": 0.0160656524275977,
+      "mean_step_difference": 135.0,
+      "mean_absolute_step_difference": 135.0
+    },
+    {
+      "batch_id": "0065_primary",
+      "target": 0.05,
+      "baseline": "dpo",
+      "method": "shift",
+      "n_available": 20,
+      "n_paired": 3,
+      "mean_reward_difference": 0.0026162276665269,
+      "mean_step_difference": 26.666666666666668,
+      "mean_absolute_step_difference": 26.666666666666668
+    },
+    {
+      "batch_id": "0065_primary",
+      "target": 0.05,
+      "baseline": "anchor",
+      "method": "shift",
+      "n_available": 20,
+      "n_paired": 13,
+      "mean_reward_difference": -0.0139176145052177,
+      "mean_step_difference": -110.76923076923076,
+      "mean_absolute_step_difference": 110.76923076923076
+    },
+    {
+      "batch_id": "0065_primary",
+      "target": 0.1,
+      "baseline": "dpo",
+      "method": "anchor",
+      "n_available": 20,
+      "n_paired": 0,
+      "mean_reward_difference": null,
+      "mean_step_difference": null,
+      "mean_absolute_step_difference": null
+    },
+    {
+      "batch_id": "0065_primary",
+      "target": 0.1,
+      "baseline": "dpo",
+      "method": "shift",
+      "n_available": 20,
+      "n_paired": 20,
+      "mean_reward_difference": 0.0038795345962669,
+      "mean_step_difference": 67.0,
+      "mean_absolute_step_difference": 67.0
+    },
+    {
+      "batch_id": "0065_primary",
+      "target": 0.1,
+      "baseline": "anchor",
+      "method": "shift",
+      "n_available": 20,
+      "n_paired": 0,
+      "mean_reward_difference": null,
+      "mean_step_difference": null,
+      "mean_absolute_step_difference": null
+    }
+  ],
+  "representation": [
+    {
+      "feature": "independent",
+      "reward_world": "multi",
+      "rank": 6,
+      "condition_number": 1.0,
+      "representability_residual": 1.0235750533041806e-15,
+      "best_found_objective": 1.4337808304830275,
+      "best_found_grad_norm": 2.210628083210963e-11,
+      "successful_starts": 10
+    },
+    {
+      "feature": "coupled",
+      "reward_world": "multi",
+      "rank": 6,
+      "condition_number": 5.555387915047684,
+      "representability_residual": 2.010699415441723e-15,
+      "best_found_objective": 1.4337808304830275,
+      "best_found_grad_norm": 7.75801445412862e-10,
+      "successful_starts": 7
+    },
+    {
+      "feature": "low",
+      "reward_world": "multi",
+      "rank": 2,
+      "condition_number": 1.4585306241223084,
+      "representability_residual": 1.8734513947148528,
+      "best_found_objective": 1.206833934622615,
+      "best_found_grad_norm": 1.0209803586665092e-11,
+      "successful_starts": 13
+    },
+    {
+      "feature": "independent",
+      "reward_world": "single",
+      "rank": 6,
+      "condition_number": 1.0,
+      "representability_residual": 1.3077560134122365e-15,
+      "best_found_objective": 0.7250540410194899,
+      "best_found_grad_norm": 3.689947642845451e-10,
+      "successful_starts": 11
+    },
+    {
+      "feature": "coupled",
+      "reward_world": "single",
+      "rank": 6,
+      "condition_number": 5.555387915047684,
+      "representability_residual": 2.4424906541753444e-15,
+      "best_found_objective": 0.72505404101949,
+      "best_found_grad_norm": 1.1663303117834276e-10,
+      "successful_starts": 8
+    },
+    {
+      "feature": "low",
+      "reward_world": "single",
+      "rank": 2,
+      "condition_number": 1.4585306241223084,
+      "representability_residual": 1.766234428228391,
+      "best_found_objective": 0.3487125932943065,
+      "best_found_grad_norm": 3.2334481007289867e-10,
+      "successful_starts": 12
+    },
+    {
+      "feature": "independent",
+      "reward_world": "graded",
+      "rank": 6,
+      "condition_number": 1.0,
+      "representability_residual": 1.5857156540161844e-15,
+      "best_found_objective": 1.189990424870787,
+      "best_found_grad_norm": 9.863479010819828e-10,
+      "successful_starts": 7
+    },
+    {
+      "feature": "coupled",
+      "reward_world": "graded",
+      "rank": 6,
+      "condition_number": 5.555387915047684,
+      "representability_residual": 1.6354606405429e-15,
+      "best_found_objective": 1.1899904248707869,
+      "best_found_grad_norm": 7.410168970754129e-11,
+      "successful_starts": 12
+    },
+    {
+      "feature": "low",
+      "reward_world": "graded",
+      "rank": 2,
+      "condition_number": 1.4585306241223084,
+      "representability_residual": 2.144166231620233,
+      "best_found_objective": 0.8693584479818006,
+      "best_found_grad_norm": 3.014022131737268e-09,
+      "successful_starts": 15
+    }
+  ],
+  "total_training_seconds": 212.17682389976108,
+  "counterfactual_final": [
+    {
+      "counterfactual_world": "multi",
+      "p0": 0.047279748411232,
+      "p1": 0.0028055213447887,
+      "reward": 1.044474227066443,
+      "probe_margin": 2.824492667458132
+    },
+    {
+      "counterfactual_world": "single",
+      "p0": 0.047279748411232,
+      "p1": 0.0028055213447887,
+      "reward": 0.094559496822464,
+      "probe_margin": 2.824492667458132
+    },
+    {
+      "counterfactual_world": "graded",
+      "p0": 0.047279748411232,
+      "p1": 0.0028055213447887,
+      "reward": 0.7120040714810505,
+      "probe_margin": 2.824492667458132
+    }
+  ]
+}

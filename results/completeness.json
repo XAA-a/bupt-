@@ -1,0 +1,23 @@
+{
+  "total_runs": 11226,
+  "primary_runs": 4860,
+  "control_runs": 6360,
+  "deterministic_runs": 6,
+  "raw_batches": 567,
+  "all_finite": true,
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 20261215,
+  "seed_unit": true,
+  "block_counts": {
+    "primary": 4860,
+    "lr": 1620,
+    "reference": 1620,
+    "geometry": 1080,
+    "equal_edges": 540,
+    "unnormalized": 540,
+    "beta": 540,
+    "lambda": 240,
+    "shift": 180,
+    "mechanism": 6
+  }
+}
